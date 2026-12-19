@@ -1,11 +1,9 @@
 module github.com/conductorone/baton-okta-ciam-workforce
 
-go 1.27.4
-
-toolchain go1.27.5
+go 1.27.5
 
 require (
-	github.com/conductorone/baton-sdk v0.51.0
+	github.com/conductorone/baton-sdk v0.51.1
 	github.com/deckarep/golang-set/v2 v2.9.0
 	github.com/ennyjfrick/ruleguard-logfatal v0.0.2
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
