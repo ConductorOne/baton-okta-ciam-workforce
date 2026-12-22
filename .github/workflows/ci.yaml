@@ -34,7 +34,7 @@ jobs:
       - name: Build baton-okta-ciam-workforce
         run: go build ./cmd/baton-okta-ciam-workforce
       - name: Test syncing
-        uses: ConductorOne/github-workflows/actions/sync-test@v2
+        uses: ConductorOne/github-workflows/actions/sync-test@v4
         with:
           connector: ./baton-okta-ciam-workforce
           baton-entitlement: 'group:00gw08799oN84g2FA697:member'
